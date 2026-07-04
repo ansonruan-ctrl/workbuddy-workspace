@@ -12,7 +12,7 @@
 !IDENTITY.md
 !USER.md
 !settings.json
-!.mcp.json
+# .mcp.json 含本地代理端口，每设备不同，不同步
 !skills/
 !inspiration/
 
