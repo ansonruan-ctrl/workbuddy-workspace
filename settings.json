@@ -1,0 +1,39 @@
+{
+  "enabledPlugins": {
+    "weixinpay@workbuddy-builtin": false
+  },
+  "claw": {
+    "channels": {
+      "wechatmp": {
+        "enabled": true,
+        "connectionMode": "webhook"
+      }
+    },
+    "users": {
+      "2af99b8a-4fbe-404c-889b-608656949680": {
+        "channels": {
+          "wechatmp": {
+            "enabled": true,
+            "connectionMode": "webhook",
+            "artifactUploadEnabled": true
+          }
+        }
+      }
+    },
+    "legacyOwnerUid": "2af99b8a-4fbe-404c-889b-608656949680"
+  },
+  "sandbox": {
+    "extraAllowWrite": [
+      "~/.tencent-cloudq",
+      "~/.andonq",
+      "~/.xiaoe-cloud",
+      "~/.config/wecom/",
+      "~/.lark-cli",
+      "~/.lark-channel/",
+      "~/.dws",
+      "/tmp/dws-cache",
+      "~/.tmeet",
+      "~/Library/Application Support/tmeet"
+    ]
+  }
+}

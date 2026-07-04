@@ -1,0 +1,18 @@
+{
+  "name": "内容总结",
+  "installedAt": 1781564759017,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2053082894098632704",
+  "examples_zh": [
+    "总结这篇36kr的文章",
+    "把这个B站视频的内容总结一下",
+    "总结这个PDF报告的核心观点"
+  ],
+  "examples_en": [
+    "Summarize this article from the URL",
+    "Summarize the content of this YouTube video",
+    "Extract key points from this PDF report"
+  ],
+  "iconSource": "letter:auto"
+}
