@@ -1,0 +1,25 @@
+# WorkBuddy 本地运行时数据（不同步，每设备独立）
+.workbuddy/memory/
+.workbuddy/tmp/
+.workbuddy/cache/
+
+# 常见构建产物
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# 环境与密钥
+.env
+.env.local
+*.pem
+*.key
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
